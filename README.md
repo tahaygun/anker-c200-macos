@@ -16,6 +16,8 @@ It targets macOS 14 or later. The app is locally signed without Apple
 notarization. If macOS blocks the downloaded app, you can build it locally
 from the tagged source.
 
+![Anker C200 Controls showing a sample preview and controls for mirroring, zoom, pan, tilt, and saturation](docs/screenshot.png)
+
 ## Use
 
 - **Read Settings** reads the camera's current settings.
